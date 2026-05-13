@@ -2,7 +2,11 @@
   "name": "playwright-bdd-alza",
   "version": "1.0.0",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test": "cucumber-js",
+    "test:headed": "cucumber-js",
+    "pw": "playwright test"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
